@@ -1,0 +1,81 @@
+{
+  "fig1_best_single_group": {
+    "1h": "B  account behaviour",
+    "6h": "B  account behaviour",
+    "24h": "B  account behaviour",
+    "72h": "B  account behaviour",
+    "7d": "A  timing"
+  },
+  "fig1_ABCD_minus_AB_mean": -0.0269,
+  "fig2_mean_pr_auc_by_model": {
+    "AB_GBT": 0.5255,
+    "AB_RM_GBT": 0.4875,
+    "ABCD_GBT": 0.4668,
+    "ABCD_RM_REP_GBT": 0.4501,
+    "AB_LR": 0.4096
+  },
+  "fig1_AB_GBT_cutoffs_above_best_baseline": [
+    "1h",
+    "6h",
+    "24h",
+    "72h",
+    "7d"
+  ],
+  "fig3_later_period_PR_AUC": {
+    "StarGuard": {
+      "24h": 0.533,
+      "7d": 0.545
+    },
+    "Star count": {
+      "24h": 0.584,
+      "7d": 0.566
+    },
+    "Burst rule": {
+      "24h": 0.547,
+      "7d": 0.559
+    }
+  },
+  "fig2_P3_supported": "3/21",
+  "fig2_P3_against": 6,
+  "fig2_P2_supported": "2/21",
+  "fig2_P2_against": 7,
+  "fig5_speedup_at_largest_size": {
+    "graph: LSH": {
+      "1": 1.0,
+      "2": 0.98,
+      "4": 0.89
+    },
+    "graph: exact": {
+      "1": 1.0,
+      "2": 1.16,
+      "4": 1.24
+    },
+    "group D: NCD features": {
+      "1": 1.0,
+      "2": 1.24,
+      "4": 1.14
+    }
+  },
+  "fig7_exact_over_lsh": [
+    0.2,
+    0.33
+  ],
+  "fig3_P1_best_model_24h": "REF_volume",
+  "fig4_lift_7d": {
+    "AB_LR": 1.61,
+    "ABCD_LR": 1.08,
+    "ABCD_GBT": 1.08,
+    "R1": 1.45,
+    "R3_burst": 1.66,
+    "REF_volume": 2.28
+  },
+  "fig5_realised_FPR_range_pct": [
+    0.64,
+    0.91
+  ],
+  "fig5_best_lockstep_recall_pct": 1.64,
+  "fig6_flag_all_F1": {
+    "validation": 0.539,
+    "test": 0.506
+  }
+}

@@ -1,0 +1,16 @@
+model,cutoff,REF_volume,v7_GBT_raw,supported
+v9_GBT_rank_C2,1h,False,False,False
+v9_GBT_rank_C2,24h,False,False,False
+v9_GBT_rank_C2,6h,False,True,False
+v9_GBT_rank_C2,72h,False,True,False
+v9_GBT_rank_C2,7d,False,False,False
+v9_two_head_C2,1h,False,True,False
+v9_two_head_C2,24h,False,False,False
+v9_two_head_C2,6h,False,True,False
+v9_two_head_C2,72h,False,True,False
+v9_two_head_C2,7d,False,False,False
+v9_vol_stacked_C2,1h,False,True,False
+v9_vol_stacked_C2,24h,False,False,False
+v9_vol_stacked_C2,6h,False,True,False
+v9_vol_stacked_C2,72h,False,False,False
+v9_vol_stacked_C2,7d,False,False,False

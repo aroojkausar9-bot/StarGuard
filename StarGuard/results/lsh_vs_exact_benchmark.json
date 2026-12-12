@@ -1,0 +1,22 @@
+{
+  "blocks": [
+    "2024-03-12",
+    "2024-04-04",
+    "2024-04-27",
+    "2024-05-20",
+    "2024-06-12",
+    "2024-07-05"
+  ],
+  "accounts": 8528,
+  "pairs_sharing_a_repo (exact join rows, before aggregation)": 6021190.0,
+  "exact_seconds": 15.7,
+  "lsh_seconds": 10.8,
+  "speedup_exact_over_lsh": 1.44,
+  "exact_edges": 47540,
+  "lsh_edges": 47332,
+  "candidate_recall": 0.9956,
+  "lsh_precision": 1.0,
+  "hash_tables": 4,
+  "jaccard": 0.6,
+  "verdict": "modestly cheaper"
+}

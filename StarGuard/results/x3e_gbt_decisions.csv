@@ -1,0 +1,6 @@
+hypothesis (GBT family),PRIMARY supported at,PRIMARY significantly worse at,survives Holm,refit better at,grouped CV better at,beyond-volume skill better at
+H1 (ABC vs AB),none,['72h'],none,none,"['72h', '7d']",none
+H1 with lockstep (ABCL vs AB),['7d'],none,none,none,"['72h', '7d']",['7d']
+H2 (full vs best single group),none,none,none,none,"['1h', '24h', '6h']","['1h', '24h', '6h']"
+H4 (ABCD vs ABC),none,"['1h', '7d']",none,none,"['1h', '24h', '6h']",['72h']
+H4 with lockstep (ABCDL vs ABCL),none,"['1h', '7d']",none,none,"['1h', '24h', '6h']",none

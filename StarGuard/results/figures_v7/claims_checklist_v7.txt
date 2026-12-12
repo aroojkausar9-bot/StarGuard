@@ -1,0 +1,13 @@
+CLAIMS SUPPORTED BY THE NUMBERS ABOVE
+- Over the whole ranking, A+B (GBT) is above the best baseline at 5/5 cutoffs ['1h', '6h', '24h', '72h', '7d'] (Fig 1, point estimates)
+- Calibrated threshold: realised false-positive rate of the learned models 0.64-0.91 % against a 1 % target (Fig 5)
+WHAT YOU MUST SAY HONESTLY
+- Paired tests vs baselines under P3: 3/21 comparisons significantly favour our model (Fig 2) -> mostly NOT supported
+- Top-2 % lift at 7 d: best baseline 2.28 vs best learned model 1.61 (Fig 4)
+- Best lockstep recall at the calibrated 1 % operating point: 1.64 % (Fig 5)
+ALWAYS STATE
+- Labels are StarScout's suspected campaigns, not ground truth; results are agreement with reference labels.
+- Lockstep did not reproduce at window scale; the causes were diagnosed (Fig 6).
+- The exact join was faster than LSH at the scale that could be run (Fig 7), if the ratio in Fig 7 is below 1.
+- The protocols disagree (Fig 3): quote all three, with the chronological one as the pre-declared primary.
+- Evaluation safeguards: leakage audit (Notebook 2d), owner-clustered bootstrap, Holm correction, pre-registration.

@@ -1,0 +1,8 @@
+,Protocol A: chronological test,Protocol A: chronological test,Protocol B: grouped CV,Protocol B: grouped CV
+cutoff,24h,72h,24h,72h
+model,,,,
+ABCD_GBT,0.398,0.37,0.437,0.473
+ABCD_LR,0.378,0.367,0.269,0.298
+AB_LR,0.41,0.4,0.264,0.265
+R3_burst,0.547,0.552,0.157,0.157
+REF_volume,0.584,0.574,0.16,0.163

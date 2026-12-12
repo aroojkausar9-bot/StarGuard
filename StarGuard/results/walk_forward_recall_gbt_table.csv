@@ -1,0 +1,6 @@
+,recall_%,recall_%,wrongly_flagged_%,wrongly_flagged_%
+cutoff,24h,7d,24h,7d
+model,,,,
+Gradient boosting,0.8,1.1,0.3,0.4
+Logistic regression,0.3,0.3,0.2,0.2
+Star count,0.1,0.6,0.1,0.2

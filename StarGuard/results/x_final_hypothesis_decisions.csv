@@ -1,0 +1,5 @@
+hypothesis,comparisons,supported_at,survive_Holm,significantly_WORSE_at,decision
+H1,2,none,none,['72h'],NOT SUPPORTED
+H2,3,none,['24h'],none,NOT SUPPORTED
+H4,5,none,none,none,NOT SUPPORTED
+H3,1,"6-block benchmark 1.44x; scaling runs: exact/LSH = 0.87 at the largest size, LSH faster in 8% of 12 runs",n/a,n/a,NOT SUPPORTED at the tested scale (exact was as fast or faster)

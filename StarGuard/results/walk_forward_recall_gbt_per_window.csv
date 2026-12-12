@@ -1,0 +1,19 @@
+model,cutoff,window,tp,pos,fp,neg
+Logistic regression,24h,1,2,846,4,1422
+Gradient boosting,24h,1,11,846,6,1422
+Star count,24h,1,1,846,1,1422
+Logistic regression,24h,2,3,682,1,1330
+Gradient boosting,24h,2,1,682,0,1330
+Star count,24h,2,1,682,0,1330
+Logistic regression,24h,3,0,10,2,387
+Gradient boosting,24h,3,0,10,2,387
+Star count,24h,3,0,10,3,387
+Logistic regression,7d,1,0,846,2,1422
+Gradient boosting,7d,1,9,846,3,1422
+Star count,7d,1,1,846,3,1422
+Logistic regression,7d,2,3,682,1,1330
+Gradient boosting,7d,2,8,682,3,1330
+Star count,7d,2,3,682,0,1330
+Logistic regression,7d,3,1,10,4,387
+Gradient boosting,7d,3,0,10,7,387
+Star count,7d,3,5,10,3,387

@@ -1,0 +1,8 @@
+check,period,n_lockstep_pos,n_repos,prevalence,precision,recall,F1,kappa,ROC_AUC,flagged_share_all_repos,median_group_size_controls,chosen_N
+flag-everything baseline,validation,877.0,2377.0,0.36895246108540175,0.36895246108540175,1.0,0.5390288875230486,0.0,,,,
+flag-everything baseline,test,642.0,1894.0,0.33896515311510034,0.33896515311510034,1.0,0.5063091482649843,0.0,,,,
+2e chosen setting (F1-selected),validation,,,,0.3977951309141019,0.9874572405929304,0.5671250818598559,0.0867523031764945,,,,
+2e chosen setting (F1-selected),test,,,,0.3702177751618599,0.9797507788161994,0.5373771892353695,0.0893009841329323,,,,
+2e l_share: ROC-AUC vs lockstep labels / flagged share of ALL repos,validation,,,,,,,,0.5009122006841504,0.9132075471698113,,
+2e l_share: ROC-AUC vs lockstep labels / flagged share of ALL repos,test,,,,,,,,0.5251174444875737,0.8965699208443272,,
+2e giant component: median l_max_group among CONTROLS vs chosen N,all,,,,,,,,,,89.0,20.0

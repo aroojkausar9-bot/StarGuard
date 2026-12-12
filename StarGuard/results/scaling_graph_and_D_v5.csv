@@ -1,0 +1,34 @@
+stage,size,size_unit,accounts,cores,seconds,peak_rss_MB,edges
+graph: LSH,2,entry-day blocks,2669.0,1,10.7,1531,10384
+graph: exact,2,entry-day blocks,2669.0,1,3.4,1802,10531
+graph: LSH,4,entry-day blocks,5124.0,1,5.7,1894,36620
+graph: exact,4,entry-day blocks,5124.0,1,2.4,1983,36761
+graph: LSH,8,entry-day blocks,10180.0,1,10.7,2019,65566
+graph: exact,8,entry-day blocks,10180.0,1,5.7,1952,65935
+graph: LSH,16,entry-day blocks,19089.0,1,8.5,1982,104823
+graph: exact,16,entry-day blocks,19089.0,1,8.8,1978,105039
+graph: LSH,2,entry-day blocks,2669.0,2,5.1,2457,10384
+graph: exact,2,entry-day blocks,2669.0,2,2.0,2460,10531
+graph: LSH,4,entry-day blocks,5124.0,2,4.1,2499,36620
+graph: exact,4,entry-day blocks,5124.0,2,2.9,2409,36761
+graph: LSH,8,entry-day blocks,10180.0,2,6.4,2499,65566
+graph: exact,8,entry-day blocks,10180.0,2,2.7,2524,65935
+graph: LSH,16,entry-day blocks,19089.0,2,8.7,2560,104823
+graph: exact,16,entry-day blocks,19089.0,2,7.6,2444,105039
+graph: LSH,2,entry-day blocks,2669.0,4,2.9,2623,10384
+graph: exact,2,entry-day blocks,2669.0,4,2.0,2627,10531
+graph: LSH,4,entry-day blocks,5124.0,4,6.9,2724,36620
+graph: exact,4,entry-day blocks,5124.0,4,1.9,2725,36761
+graph: LSH,8,entry-day blocks,10180.0,4,9.1,2800,65566
+graph: exact,8,entry-day blocks,10180.0,4,3.0,2803,65935
+graph: LSH,16,entry-day blocks,19089.0,4,9.6,2855,104823
+graph: exact,16,entry-day blocks,19089.0,4,7.1,2855,105039
+group D: NCD features,150,repositories (x5 cutoffs),,1,106.5,3114,750
+group D: NCD features,300,repositories (x5 cutoffs),,1,39.0,3369,1500
+group D: NCD features,600,repositories (x5 cutoffs),,1,60.2,3881,3000
+group D: NCD features,150,repositories (x5 cutoffs),,2,26.2,4067,750
+group D: NCD features,300,repositories (x5 cutoffs),,2,32.9,4186,1500
+group D: NCD features,600,repositories (x5 cutoffs),,2,48.6,4237,3000
+group D: NCD features,150,repositories (x5 cutoffs),,4,26.7,4597,750
+group D: NCD features,300,repositories (x5 cutoffs),,4,34.8,4695,1500
+group D: NCD features,600,repositories (x5 cutoffs),,4,52.7,4838,3000

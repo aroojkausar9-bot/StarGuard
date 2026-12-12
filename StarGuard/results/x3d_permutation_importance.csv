@@ -1,0 +1,9 @@
+cutoff,group,mean,std
+24h,A temporal,0.2671,0.0328
+24h,B account,0.1345,0.0142
+24h,D compression,0.142,0.0275
+72h,A temporal,0.2544,0.0557
+72h,B account,0.1279,0.0277
+72h,C graph,0.1347,0.0151
+72h,D compression,0.1247,0.0248
+72h,L lockstep-lite,0.0466,0.0263

@@ -1,0 +1,485 @@
+{
+  "groupC_lsh_seconds": 163.5,
+  "lsh_vs_exact": {
+    "blocks": [
+      "2024-03-12",
+      "2024-04-04",
+      "2024-04-27",
+      "2024-05-20",
+      "2024-06-12",
+      "2024-07-05"
+    ],
+    "accounts": 8528,
+    "pairs_sharing_a_repo (exact join rows, before aggregation)": 6021190.0,
+    "exact_seconds": 15.7,
+    "lsh_seconds": 10.8,
+    "speedup_exact_over_lsh": 1.44,
+    "exact_edges": 47540,
+    "lsh_edges": 47332,
+    "candidate_recall": 0.9956,
+    "lsh_precision": 1.0,
+    "hash_tables": 4,
+    "jaccard": 0.6,
+    "verdict": "modestly cheaper"
+  },
+  "nb2c": {
+    "accounts": 176050,
+    "edges": 1045674,
+    "suspicious_components": 1997
+  },
+  "group_D_build_seconds": 2525.4,
+  "nb2a": {
+    "rows": 110160,
+    "R1_floor": 50,
+    "R1_share": 0.5
+  },
+  "nb2b": {
+    "D_rows": 110160,
+    "reproduction4": [
+      {
+        "trace": "id",
+        "unsupervised_t (2nd pct)": 0.526,
+        "F1 at that t": 0.7,
+        "precision": 0.605,
+        "recall": 0.831,
+        "best F1 over grid (oracle, optimistic)": 0.709,
+        "at t": 0.5
+      },
+      {
+        "trace": "dt",
+        "unsupervised_t (2nd pct)": 0.478,
+        "F1 at that t": 0.527,
+        "precision": 0.695,
+        "recall": 0.425,
+        "best F1 over grid (oracle, optimistic)": 0.738,
+        "at t": 0.6
+      }
+    ],
+    "synthetic_demo": false
+  },
+  "spark_mllib_full_seconds": 436.8,
+  "groupC_truncated": false,
+  "leakage_audit": [
+    {
+      "check": "A/B: features recomputed from raw stars with a hard cut at t0 + k equal the saved Notebook 1 features",
+      "result": "PASS",
+      "detail": "22,500 values compared; smallest share of matching values over cutoffs/features = 1.0000; largest absolute difference 0.00e+00"
+    },
+    {
+      "check": "Baselines R1/R2/R2b: hiding all stars after the cutoff changes no flag",
+      "result": "PASS",
+      "detail": "19,072,940 star-level flags compared over 5 cutoffs x 4 theta x 5 delta settings; 0 differ"
+    },
+    {
+      "check": "Group D: every event used lies in [T - 14 d, T), T = t0 + k",
+      "result": "PASS",
+      "detail": "2,007,464 trace events; latest event is 1.0 s before the cutoff; earliest is 0.00 d after the look-back start"
+    },
+    {
+      "check": "Group D: recomputing the NCD features from hard-truncated data reproduces the saved values",
+      "result": "PASS",
+      "detail": "1,250 repository-cutoff rows x 15 features compared; columns that differ: none"
+    },
+    {
+      "check": "Group C: snapshot exposure is at most 72 h for every repository",
+      "result": "PASS",
+      "detail": "min 48.0 h, median 57.4 h, max 72.0 h"
+    },
+    {
+      "check": "Group C: every saved (account, repository) pair is reproducible from a hard-truncated rebuild",
+      "result": "PASS",
+      "detail": "177,690 saved pairs checked on blocks ['2024-04-04', '2024-05-20', '2024-07-05']; 0 not reproducible (pairs lying at or after T would show up here)"
+    }
+  ],
+  "groupB2_build_seconds": 394.6,
+  "scaling_v5": [
+    {
+      "stage": "graph: LSH",
+      "size": 2,
+      "size_unit": "entry-day blocks",
+      "accounts": 2669.0,
+      "cores": 1,
+      "seconds": 10.7,
+      "peak_rss_MB": 1531,
+      "edges": 10384
+    },
+    {
+      "stage": "graph: exact",
+      "size": 2,
+      "size_unit": "entry-day blocks",
+      "accounts": 2669.0,
+      "cores": 1,
+      "seconds": 3.4,
+      "peak_rss_MB": 1802,
+      "edges": 10531
+    },
+    {
+      "stage": "graph: LSH",
+      "size": 4,
+      "size_unit": "entry-day blocks",
+      "accounts": 5124.0,
+      "cores": 1,
+      "seconds": 5.7,
+      "peak_rss_MB": 1894,
+      "edges": 36620
+    },
+    {
+      "stage": "graph: exact",
+      "size": 4,
+      "size_unit": "entry-day blocks",
+      "accounts": 5124.0,
+      "cores": 1,
+      "seconds": 2.4,
+      "peak_rss_MB": 1983,
+      "edges": 36761
+    },
+    {
+      "stage": "graph: LSH",
+      "size": 8,
+      "size_unit": "entry-day blocks",
+      "accounts": 10180.0,
+      "cores": 1,
+      "seconds": 10.7,
+      "peak_rss_MB": 2019,
+      "edges": 65566
+    },
+    {
+      "stage": "graph: exact",
+      "size": 8,
+      "size_unit": "entry-day blocks",
+      "accounts": 10180.0,
+      "cores": 1,
+      "seconds": 5.7,
+      "peak_rss_MB": 1952,
+      "edges": 65935
+    },
+    {
+      "stage": "graph: LSH",
+      "size": 16,
+      "size_unit": "entry-day blocks",
+      "accounts": 19089.0,
+      "cores": 1,
+      "seconds": 8.5,
+      "peak_rss_MB": 1982,
+      "edges": 104823
+    },
+    {
+      "stage": "graph: exact",
+      "size": 16,
+      "size_unit": "entry-day blocks",
+      "accounts": 19089.0,
+      "cores": 1,
+      "seconds": 8.8,
+      "peak_rss_MB": 1978,
+      "edges": 105039
+    },
+    {
+      "stage": "graph: LSH",
+      "size": 2,
+      "size_unit": "entry-day blocks",
+      "accounts": 2669.0,
+      "cores": 2,
+      "seconds": 5.1,
+      "peak_rss_MB": 2457,
+      "edges": 10384
+    },
+    {
+      "stage": "graph: exact",
+      "size": 2,
+      "size_unit": "entry-day blocks",
+      "accounts": 2669.0,
+      "cores": 2,
+      "seconds": 2.0,
+      "peak_rss_MB": 2460,
+      "edges": 10531
+    },
+    {
+      "stage": "graph: LSH",
+      "size": 4,
+      "size_unit": "entry-day blocks",
+      "accounts": 5124.0,
+      "cores": 2,
+      "seconds": 4.1,
+      "peak_rss_MB": 2499,
+      "edges": 36620
+    },
+    {
+      "stage": "graph: exact",
+      "size": 4,
+      "size_unit": "entry-day blocks",
+      "accounts": 5124.0,
+      "cores": 2,
+      "seconds": 2.9,
+      "peak_rss_MB": 2409,
+      "edges": 36761
+    },
+    {
+      "stage": "graph: LSH",
+      "size": 8,
+      "size_unit": "entry-day blocks",
+      "accounts": 10180.0,
+      "cores": 2,
+      "seconds": 6.4,
+      "peak_rss_MB": 2499,
+      "edges": 65566
+    },
+    {
+      "stage": "graph: exact",
+      "size": 8,
+      "size_unit": "entry-day blocks",
+      "accounts": 10180.0,
+      "cores": 2,
+      "seconds": 2.7,
+      "peak_rss_MB": 2524,
+      "edges": 65935
+    },
+    {
+      "stage": "graph: LSH",
+      "size": 16,
+      "size_unit": "entry-day blocks",
+      "accounts": 19089.0,
+      "cores": 2,
+      "seconds": 8.7,
+      "peak_rss_MB": 2560,
+      "edges": 104823
+    },
+    {
+      "stage": "graph: exact",
+      "size": 16,
+      "size_unit": "entry-day blocks",
+      "accounts": 19089.0,
+      "cores": 2,
+      "seconds": 7.6,
+      "peak_rss_MB": 2444,
+      "edges": 105039
+    },
+    {
+      "stage": "graph: LSH",
+      "size": 2,
+      "size_unit": "entry-day blocks",
+      "accounts": 2669.0,
+      "cores": 4,
+      "seconds": 2.9,
+      "peak_rss_MB": 2623,
+      "edges": 10384
+    },
+    {
+      "stage": "graph: exact",
+      "size": 2,
+      "size_unit": "entry-day blocks",
+      "accounts": 2669.0,
+      "cores": 4,
+      "seconds": 2.0,
+      "peak_rss_MB": 2627,
+      "edges": 10531
+    },
+    {
+      "stage": "graph: LSH",
+      "size": 4,
+      "size_unit": "entry-day blocks",
+      "accounts": 5124.0,
+      "cores": 4,
+      "seconds": 6.9,
+      "peak_rss_MB": 2724,
+      "edges": 36620
+    },
+    {
+      "stage": "graph: exact",
+      "size": 4,
+      "size_unit": "entry-day blocks",
+      "accounts": 5124.0,
+      "cores": 4,
+      "seconds": 1.9,
+      "peak_rss_MB": 2725,
+      "edges": 36761
+    },
+    {
+      "stage": "graph: LSH",
+      "size": 8,
+      "size_unit": "entry-day blocks",
+      "accounts": 10180.0,
+      "cores": 4,
+      "seconds": 9.1,
+      "peak_rss_MB": 2800,
+      "edges": 65566
+    },
+    {
+      "stage": "graph: exact",
+      "size": 8,
+      "size_unit": "entry-day blocks",
+      "accounts": 10180.0,
+      "cores": 4,
+      "seconds": 3.0,
+      "peak_rss_MB": 2803,
+      "edges": 65935
+    },
+    {
+      "stage": "graph: LSH",
+      "size": 16,
+      "size_unit": "entry-day blocks",
+      "accounts": 19089.0,
+      "cores": 4,
+      "seconds": 9.6,
+      "peak_rss_MB": 2855,
+      "edges": 104823
+    },
+    {
+      "stage": "graph: exact",
+      "size": 16,
+      "size_unit": "entry-day blocks",
+      "accounts": 19089.0,
+      "cores": 4,
+      "seconds": 7.1,
+      "peak_rss_MB": 2855,
+      "edges": 105039
+    },
+    {
+      "stage": "group D: NCD features",
+      "size": 150,
+      "size_unit": "repositories (x5 cutoffs)",
+      "accounts": NaN,
+      "cores": 1,
+      "seconds": 106.5,
+      "peak_rss_MB": 3114,
+      "edges": 750
+    },
+    {
+      "stage": "group D: NCD features",
+      "size": 300,
+      "size_unit": "repositories (x5 cutoffs)",
+      "accounts": NaN,
+      "cores": 1,
+      "seconds": 39.0,
+      "peak_rss_MB": 3369,
+      "edges": 1500
+    },
+    {
+      "stage": "group D: NCD features",
+      "size": 600,
+      "size_unit": "repositories (x5 cutoffs)",
+      "accounts": NaN,
+      "cores": 1,
+      "seconds": 60.2,
+      "peak_rss_MB": 3881,
+      "edges": 3000
+    },
+    {
+      "stage": "group D: NCD features",
+      "size": 150,
+      "size_unit": "repositories (x5 cutoffs)",
+      "accounts": NaN,
+      "cores": 2,
+      "seconds": 26.2,
+      "peak_rss_MB": 4067,
+      "edges": 750
+    },
+    {
+      "stage": "group D: NCD features",
+      "size": 300,
+      "size_unit": "repositories (x5 cutoffs)",
+      "accounts": NaN,
+      "cores": 2,
+      "seconds": 32.9,
+      "peak_rss_MB": 4186,
+      "edges": 1500
+    },
+    {
+      "stage": "group D: NCD features",
+      "size": 600,
+      "size_unit": "repositories (x5 cutoffs)",
+      "accounts": NaN,
+      "cores": 2,
+      "seconds": 48.6,
+      "peak_rss_MB": 4237,
+      "edges": 3000
+    },
+    {
+      "stage": "group D: NCD features",
+      "size": 150,
+      "size_unit": "repositories (x5 cutoffs)",
+      "accounts": NaN,
+      "cores": 4,
+      "seconds": 26.7,
+      "peak_rss_MB": 4597,
+      "edges": 750
+    },
+    {
+      "stage": "group D: NCD features",
+      "size": 300,
+      "size_unit": "repositories (x5 cutoffs)",
+      "accounts": NaN,
+      "cores": 4,
+      "seconds": 34.8,
+      "peak_rss_MB": 4695,
+      "edges": 1500
+    },
+    {
+      "stage": "group D: NCD features",
+      "size": 600,
+      "size_unit": "repositories (x5 cutoffs)",
+      "accounts": NaN,
+      "cores": 4,
+      "seconds": 52.7,
+      "peak_rss_MB": 4838,
+      "edges": 3000
+    }
+  ],
+  "lockstep_truncated": false,
+  "lockstep_build_seconds": 216.8,
+  "nb2e": {
+    "chosen": {
+      "M": 5,
+      "DELTA_H": 6,
+      "N": 20,
+      "TAU": 0.1
+    },
+    "default": {
+      "M": 3,
+      "DELTA_H": 24,
+      "N": 10,
+      "TAU": 0.3
+    },
+    "edges": 4015383,
+    "truncated": false
+  },
+  "spark_mllib_all_configs_seconds": 1501.1,
+  "notebook4": {
+    "ring_mate_chosen": [
+      20,
+      0.5
+    ],
+    "rep_default_L": 7,
+    "decision": [
+      {
+        "hypothesis": "H1'",
+        "P1": "not supported",
+        "P2": "REFUTED (significantly worse) at ['24h', '72h']",
+        "P3": "REFUTED (significantly worse) at ['24h', '6h', '72h']"
+      },
+      {
+        "hypothesis": "H1r",
+        "P1": "REFUTED (significantly worse) at ['24h']",
+        "P2": "not supported",
+        "P3": "not supported"
+      },
+      {
+        "hypothesis": "H2'",
+        "P1": "not supported",
+        "P2": "supported at ['24h', '6h']",
+        "P3": "not supported"
+      },
+      {
+        "hypothesis": "H4'",
+        "P1": "supported at ['6h']",
+        "P2": "not supported",
+        "P3": "REFUTED (significantly worse) at ['24h', '6h', '72h', '7d']"
+      },
+      {
+        "hypothesis": "H3' LSH vs exact (unsampled block, cap swept)",
+        "P1": "exact/LSH time = 0.20x .. 0.33x where both ran (LSH recall 0.992..0.997)",
+        "P2": "n/a",
+        "P3": "n/a"
+      }
+    ]
+  }
+}

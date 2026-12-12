@@ -1,0 +1,17 @@
+hypothesis,cutoff,comparison,PRIMARY_mean_diff,PRIMARY_CI_low,PRIMARY_CI_high,p_raw,first_model_beats_random,expanding window verdict,grouped CV verdict,p_holm,PRIMARY_verdict,survives_Holm
+H1 original (ABC vs AB),72h,ABC_LR - AB_LR,-0.053704649735479004,-0.0828444019978959,-0.02430952613790337,0.000999000999000999,False,not computed,not computed,0.015984015984015984,second better (refuted),False
+H1 original (ABC vs AB),7d,ABC_LR - AB_LR,-0.02580444676465986,-0.05581250570736682,0.0060139894588293365,0.106,False,not computed,not computed,1.0,not supported,False
+H1 with lockstep evidence (ABCL vs AB),72h,ABCL_LR - AB_LR,-0.0342126952528009,-0.07378309633873796,0.004469291300427352,0.084,False,second better,first better,1.0,not supported,False
+H1 with lockstep evidence (ABCL vs AB),7d,ABCL_LR - AB_LR,-0.020176538008025078,-0.06189480234045794,0.02399363807553698,0.352,False,second better,first better,1.0,not supported,False
+H1 lockstep increment (ABCL vs ABC),72h,ABCL_LR - ABC_LR,0.019491954482678105,-0.01146917307427188,0.05363458048894535,0.238,False,tie,first better,1.0,not supported,False
+H1 lockstep increment (ABCL vs ABC),7d,ABCL_LR - ABC_LR,0.005627908756634781,-0.027363821464521113,0.04164514568954701,0.756,False,tie,first better,1.0,not supported,False
+H4 original (ABCD vs ABC),1h,ABCD_LR - ABC_LR,-0.027918740091087548,-0.0546005648569287,0.0020558982999454947,0.07,False,not computed,not computed,0.9800000000000001,not supported,False
+H4 original (ABCD vs ABC),6h,ABCD_LR - ABC_LR,-0.00829647933230063,-0.044492539200935655,0.031114775815933828,0.65,False,not computed,not computed,1.0,not supported,False
+H4 original (ABCD vs ABC),24h,ABCD_LR - ABC_LR,-0.03258172978535317,-0.06995749268971062,0.0039001693069576236,0.09,False,not computed,not computed,1.0,not supported,False
+H4 original (ABCD vs ABC),72h,ABCD_LR - ABC_LR,0.018373188246744065,-0.01888190626900454,0.056651426266393974,0.312,False,not computed,not computed,1.0,not supported,False
+H4 original (ABCD vs ABC),7d,ABCD_LR - ABC_LR,-0.009388739212362114,-0.03457502008086874,0.01645260011673865,0.426,False,not computed,not computed,1.0,not supported,False
+H4 with lockstep (ABCDL vs ABCL),1h,ABCDL_LR - ABCL_LR,-0.027918740091087548,-0.0546005648569287,0.0020558982999454947,0.07,False,tie,tie,0.9800000000000001,not supported,False
+H4 with lockstep (ABCDL vs ABCL),6h,ABCDL_LR - ABCL_LR,-0.00829647933230063,-0.044492539200935655,0.031114775815933828,0.65,False,tie,tie,1.0,not supported,False
+H4 with lockstep (ABCDL vs ABCL),24h,ABCDL_LR - ABCL_LR,-0.03258172978535317,-0.06995749268971062,0.0039001693069576236,0.09,False,tie,tie,1.0,not supported,False
+H4 with lockstep (ABCDL vs ABCL),72h,ABCDL_LR - ABCL_LR,-0.006863461301210936,-0.03671029039804577,0.020823962324211968,0.658,False,second better,first better,1.0,not supported,False
+H4 with lockstep (ABCDL vs ABCL),7d,ABCDL_LR - ABCL_LR,-0.012600917917184117,-0.02763277140110597,0.0003716356621610999,0.06,False,second better,first better,0.8999999999999999,not supported,False

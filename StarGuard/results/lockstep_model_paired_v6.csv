@@ -1,0 +1,5 @@
+cutoff,model,versus,PR_AUC_diff,ci_lo,ci_hi,significantly_better
+72h,fixed model + dense-core lockstep features,fixed model (no lockstep features),-0.05691179541649638,-0.08509026167902847,-0.026877611693654557,False
+72h,fixed model + dense-core lockstep features,star count (baseline),-0.12654424887041338,-0.18092907987922915,-0.06490765123467619,False
+7d,fixed model + dense-core lockstep features,fixed model (no lockstep features),-0.05865056737243424,-0.08978448671483466,-0.030322648445712214,False
+7d,fixed model + dense-core lockstep features,star count (baseline),-0.10417072327590848,-0.16599147975140627,-0.039054871404462004,False

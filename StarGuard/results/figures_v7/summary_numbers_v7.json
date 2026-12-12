@@ -1,0 +1,38 @@
+{
+  "fig1_AB_LR_cutoffs_above_best_baseline": [],
+  "fig1_AB_GBT_cutoffs_above_best_baseline": [
+    "1h",
+    "6h",
+    "24h",
+    "72h",
+    "7d"
+  ],
+  "fig1_ABCD_GBT_cutoffs_above_best_baseline": [
+    "1h",
+    "24h"
+  ],
+  "fig2_P3_supported": "3/21",
+  "fig2_P2_supported": "2/21",
+  "fig3_P1_best_model_24h": "REF_volume",
+  "fig4_lift_7d": {
+    "AB_LR": 1.61,
+    "ABCD_LR": 1.08,
+    "ABCD_GBT": 1.08,
+    "R1": 1.45,
+    "R3_burst": 1.66,
+    "REF_volume": 2.28
+  },
+  "fig5_realised_FPR_range_pct": [
+    0.64,
+    0.91
+  ],
+  "fig5_best_lockstep_recall_pct": 1.64,
+  "fig6_flag_all_F1": {
+    "validation": 0.539,
+    "test": 0.506
+  },
+  "fig7_exact_over_lsh": [
+    0.2,
+    0.33
+  ]
+}

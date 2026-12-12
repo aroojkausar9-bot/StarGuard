@@ -1,0 +1,4 @@
+split,repositories,positives,prevalence,lockstep_share_of_positives,low_activity_share_of_positives
+train,15260.0,294.0,0.019,0.204,0.854
+validation,2385.0,885.0,0.371,0.991,0.01
+test,1895.0,643.0,0.339,0.998,0.008

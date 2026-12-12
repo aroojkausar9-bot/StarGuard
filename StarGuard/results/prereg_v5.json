@@ -1,0 +1,60 @@
+{
+  "written_at_utc": "2026-12-01 13:19:26",
+  "ring_mate": {
+    "settings (n_min, rho)": [
+      [
+        5,
+        0.1
+      ],
+      [
+        5,
+        0.25
+      ],
+      [
+        10,
+        0.25
+      ],
+      [
+        10,
+        0.5
+      ],
+      [
+        20,
+        0.5
+      ]
+    ],
+    "default": [
+      5,
+      0.25
+    ],
+    "popularity_cap_stars": 300,
+    "lookback_h": 168,
+    "selection_rule": "highest mean VALIDATION ROC-AUC over cutoffs 24h/72h/7d, lockstep-labelled positives vs unlabelled controls. Never F1 (flag-all trap), never test data."
+  },
+  "reputation": {
+    "label_delay_days": [
+      3,
+      7,
+      14
+    ],
+    "default": 7,
+    "prior": [
+      0.1,
+      4.0
+    ],
+    "assumption": "a repository's StarScout label is usable for scoring later repositories only L days after its first star; stars counted are those the account made before the label was known"
+  },
+  "protocols": {
+    "P1": "original chronological: train period -> test period (kept as the pre-declared primary of the proposal; a label-shift stress test)",
+    "P2": "expanding window: train+validation -> test",
+    "P3": "walk-forward over the last 12 entry days in 3 windows, train = all repositories at least 7 days older than the window (deployment-realistic)"
+  },
+  "decision_rule": "supported iff paired owner-clustered 95% CI of the PR-AUC difference excludes 0 in favour of the first model AND Holm-adjusted p < 0.05 (p-value: normal approximation with the bootstrap standard error; Holm family = the comparisons of one hypothesis within one protocol)",
+  "hypotheses": {
+    "H1'": "coordination evidence (ring-mates) adds beyond A+B at 6h/24h/72h",
+    "H1r": "account-reputation feedback adds beyond A+B",
+    "H2'": "full model beats every single evidence group at 1h/6h/24h",
+    "H4'": "compression (D) adds beyond A+B+ring-mates",
+    "H3'": "LSH beats exact join once the popularity cap is relaxed / blocks are not sampled"
+  }
+}

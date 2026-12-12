@@ -1,0 +1,7 @@
+check,result,detail
+A/B: features recomputed from raw stars with a hard cut at t0 + k equal the saved Notebook 1 features,PASS,"22,500 values compared; smallest share of matching values over cutoffs/features = 1.0000; largest absolute difference 0.00e+00"
+Baselines R1/R2/R2b: hiding all stars after the cutoff changes no flag,PASS,"19,072,940 star-level flags compared over 5 cutoffs x 4 theta x 5 delta settings; 0 differ"
+"Group D: every event used lies in [T - 14 d, T), T = t0 + k",PASS,"2,007,464 trace events; latest event is 1.0 s before the cutoff; earliest is 0.00 d after the look-back start"
+Group D: recomputing the NCD features from hard-truncated data reproduces the saved values,PASS,"1,250 repository-cutoff rows x 15 features compared; columns that differ: none"
+Group C: snapshot exposure is at most 72 h for every repository,PASS,"min 48.0 h, median 57.4 h, max 72.0 h"
+"Group C: every saved (account, repository) pair is reproducible from a hard-truncated rebuild",PASS,"177,690 saved pairs checked on blocks ['2024-04-04', '2024-05-20', '2024-07-05']; 0 not reproducible (pairs lying at or after T would show up here)"

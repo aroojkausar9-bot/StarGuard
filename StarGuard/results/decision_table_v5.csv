@@ -1,0 +1,6 @@
+hypothesis,P1,P2,P3
+H1',not supported,"REFUTED (significantly worse) at ['24h', '72h']","REFUTED (significantly worse) at ['24h', '6h', '72h']"
+H1r,REFUTED (significantly worse) at ['24h'],not supported,not supported
+H2',not supported,"supported at ['24h', '6h']",not supported
+H4',supported at ['6h'],not supported,"REFUTED (significantly worse) at ['24h', '6h', '72h', '7d']"
+"H3' LSH vs exact (unsampled block, cap swept)",exact/LSH time = 0.20x .. 0.33x where both ran (LSH recall 0.992..0.997),n/a,n/a

@@ -1,0 +1,10 @@
+pyspark==4.3.0
+numpy
+pandas
+pyarrow
+scikit-learn
+scipy
+matplotlib
+psutil
+google-cloud-bigquery
+db-dtypes

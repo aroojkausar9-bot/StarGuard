@@ -1,0 +1,11 @@
+model,never_flagged,n_pos,n_flagged,median_delay_h_among_flagged
+ABCD_LR,627,643,16,24.0
+ABCD_GBT,624,643,19,6.0
+ABC_LR,623,643,20,24.0
+AB_LR,623,643,20,24.0
+D_LR,641,643,2,3.5
+T8D_LR,634,643,9,6.0
+R1,635,643,8,24.0
+R2b,641,643,2,48.0
+R3_burst,634,643,9,1.0
+R1_plus_lockstep,626,643,17,72.0
